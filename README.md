@@ -264,6 +264,8 @@ rules:
   - IP-CIDR,10.211.167.70/24,DIRECT
   - IP-CIDR,10.168.169.132/24,DIRECT
   - IP-CIDR,10.211.166.6/24,DIRECT
+  - DOMAIN-SUFFIX,udmnntv.oracle.scan.pccw.com,DIRECT
+  - IP-CIDR,43.129.255.26/24,DIRECT
   - MATCH,🌐 Proxy          # 剩下的全部走公司 HTTP 代理
 ```
 
