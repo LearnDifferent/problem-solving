@@ -295,4 +295,21 @@ ping 10.168.124.8 正常；ping 8.8.8.8 也正常（说明外网走了 HTTP 代�
 公司代理需要认证的话，在 username/password 里填。
 如果还想让手机等设备走你这台 Mac，打开 Settings → Allow LAN，然后在手机 Wi-Fi 手动填 HTTP 代理（Mac 的局域网 IP + 7890）。
 
+## Mac 一直提醒更新系统
+
+> 下文来自 Grok
+
+打开 终端（Terminal），逐行复制粘贴下面两条命令，按回车执行（不需要 sudo）：
+
+```bash
+defaults write com.apple.SoftwareUpdate MajorOSUserNotificationDate -date "2030-01-01 00:00:00 +0000"
+```
+
+```bash
+defaults write com.apple.SoftwareUpdate UserNotificationDate -date "2030-01-01 00:00:00 +0000"
+```
+
+这两条命令把“大版本升级通知日期”和“普通通知日期”直接推到 2030 年，基本能让那种烦人的“升级到 xx”弹窗和红点消失很久。
+执行完后重启电脑，效果更好。
+如果以后想恢复，把日期改成过去的时间，或者直接删除这两个键（defaults delete ...）
 
